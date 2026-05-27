@@ -39,11 +39,11 @@ map.on('click', hideCard);
 
 // ── 地点数据 ──
 const locations = [
-  { name: "三亚", lat: 18.2528, lng: 109.5119, date: "2024年夏", story: "story1", image: "images/sanya.jpg" },
-  { name: "北京", lat: 39.9042, lng: 116.4074, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
-  { name: "上海", lat: 31.2304, lng: 121.4737, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
-  { name: "成都", lat: 30.5728, lng: 104.0668, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
-  { name: "西藏", lat: 29.6500, lng: 91.1000, date: "待填写", story: "待填写", image: "images/placeholder.jpg" }
+  { name: "乌兹别克斯坦", lat: 41.2995, lng: 69.2401, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
+  { name: "泰国", lat: 13.7563, lng: 100.5018, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
+  { name: "浙江", lat: 30.2741, lng: 120.1551, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
+  { name: "福建", lat: 26.0745, lng: 119.2965, date: "待填写", story: "待填写", image: "images/placeholder.jpg" },
+  { name: "江苏", lat: 32.0617, lng: 118.7778, date: "待填写", story: "待填写", image: "images/placeholder.jpg" }
 ];
 
 // ── 自定义小太阳图标 ──
