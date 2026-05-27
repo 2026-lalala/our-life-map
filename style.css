@@ -99,3 +99,47 @@ body {
   color: #7a6658;
   line-height: 1.7;
 }
+
+/* 顶部标题栏 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.header-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #5C4033;
+  letter-spacing: 0.5px;
+}
+
+.header-count {
+  font-size: 13px;
+  color: #F5A623;
+  font-weight: 500;
+}
+
+/* 移动端适配 */
+@media (max-width: 480px) {
+  .card {
+    width: calc(100vw - 32px);
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .header-title {
+    font-size: 15px;
+  }
+}
