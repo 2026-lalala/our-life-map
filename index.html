@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我们的人生地图</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 顶部标题栏 -->
+  <div class="header">
+    <h1 class="header-title">我们的人生地图</h1>
+    <span class="header-count">5个地方 · 我们的故事</span>
+  </div>
+
+  <!-- 地图容器 -->
+  <div id="map"></div>
+
+  <!-- 故事卡片 -->
+  <div class="card" id="story-card">
+    <button class="card-close" id="card-close">×</button>
+    <img class="card-image" id="card-image" src="" alt="">
+    <div class="card-body">
+      <h2 class="card-name" id="card-name"></h2>
+      <p class="card-date" id="card-date"></p>
+      <p class="card-story" id="card-story"></p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
